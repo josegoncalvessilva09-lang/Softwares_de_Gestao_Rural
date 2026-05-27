@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroGestão - Tecnologia no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">🌾 AgroGestão</div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#funcionalidades">Funcionalidades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section id="inicio" class="hero">
+        <h1>O Futuro do Agronegócio é Digital</h1>
+        <p>Aumente a produtividade da sua fazenda com softwares de gestão inteligentes.</p>
+        <button onclick="mostrarAlerta()">Testar Grátis</button>
+    </section>
+
+    <!-- Seção de Benefícios -->
+    <section id="beneficios" class="container">
+        <h2>Por que digitalizar sua fazenda?</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>📊 Controle Total</h3>
+                <p>Monitore custos, lucros e fluxo de caixa em um só lugar.</p>
+            </div>
+            <div class="card">
+                <h3>🌱 Alta Produtividade</h3>
+                <p>Otimize o plantio e a colheita com dados precisos.</p>
+            </div>
+            <div class="card">
+                <h3>🚜 Gestão de Máquinas</h3>
+                <p>Controle manutenções e combustível da sua frota.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Funcionalidades interativa -->
+    <section id="funcionalidades" class="bg-light">
+        <div class="container text-center">
+            <h2>Escolha seu foco de gestão</h2>
+            <p>Clique abaixo para ver o que nosso sistema oferece:</p>
+            
+            <div class="botoes-recursos">
+                <button onclick="mudarRecurso('producao')">Produção Agrícola</button>
+                <button onclick="mudarRecurso('financeiro')">Gestão Financeira</button>
+                <button onclick="mudarRecurso('rebanho')">Pecuária de Corte</button>
+            </div>
+
+            <div id="painel-recurso" class="painel">
+                Selecione uma opção acima para ver os detalhes.
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 AgroGestão Soluções Rurais. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
